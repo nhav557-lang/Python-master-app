@@ -1,0 +1,525 @@
+﻿ID,Chu_de,Loai_cau,De_bai,Code_mau,Cau_A,Cau_B,Cau_C,Cau_D,Dap_an,Giai_thich_chi_tiet
+1,Biến,DienKhuyet,Gán số 5 cho biến x,x _ ___,,,,,5,Dùng dấu = để gán giá trị cho biến.
+2,Biến,DienKhuyet,In giá trị biến x,print(___),,,,,x,print() in ra giá trị biến.
+3,Biến,DienKhuyet,Xuất ra màn hình chữ : hello World,"____(""hello World"")",,,,,print,Lệnh print dùng để in ra màn hình
+4,Biến,TracNghiem,Kiểu dữ liệu của x là gì?,x = 10,str,int,float,complex,B,Số nguyên là int.
+5,Toán tử,TracNghiem,"Tính tổng a=2, b=3",print(a ___ b),+,_,and,++,A,Dùng toán tử cộng.
+6,Toán tử,TracNghiem,Kết quả của code sau là gì?,"a=3
+b=4
+s=a+b
+print(s)",34,Lỗi,7,TRUE,C,Toán tử + dùng để cộng.
+7,Toán tử,TracNghiem,Toán tử chia là gì?,3 ___ 9,//,/,%,chia,B,Dấu / dùng để chia
+8,Toán tử,TracNghiem,Toán tử nhân là gì?,3 ___ 4,**,*,&,Nhân,B,Dấu * dùng để nhân.
+9,Toán tử,DienKhuyet,"Tính hiệu a=8780, b=8767",print(a ___ b),,,,,-,Dùng toán tử hiệu
+10,Toán tử,DienKhuyet,"Tính tổng a=2, b=98",print(a ___ b),,,,,+,Dùng toán tử cộng.
+11,Toán tử,TracNghiem,Kết quả 667 + 4 là gì?,667+4,Lỗi cú pháp,Không có lỗi,671,666,C,Toán tử + dùng để cộng.
+12,Biến,SuaLoi,Cách đặt tên biến sau sai ở đâu,345_x = 1,Tên biến không được phép chứa chữ cái viết thường,Tên biến không được bắt đầu bằng số,Phải có khoảng trắng giữa dấu gạch dưới và tên biến.,"Dấu gạch dưới chỉ được dùng cho các hằng số, không dùng cho biến.",B,"Tên biến phải bắt đầu bằng một chữ cái (a-z, A-Z) hoặc dấu gạch dưới (_). Nó không bao giờ được bắt đầu bằng một chữ số"
+13,Biến,SuaLoi,Bài toán muốn tìm x .Code sau sai ở đâu?,2x = 10,Không sai,Vì dấu = phải thay bằng dấu == thì máy mới hiểu là phép nhân.,Vì thiếu toán tử nhân (*) phải viết 2 * x=10,Vì số 2 phải nằm trong ngoặc đơn,C,"Trong toán học, ta có thể viết 2x, 5y, ab để ám chỉ phép nhân. Nhưng trong python có toán tử rõ ràng: Bạn bắt buộc phải dùng dấu sao (*) "
+14,Biến,SuaLoi,Muốn in ra màn hình chữ y. Code sau sai ở đâu,print(y),Không sai,Print phải viết hoa,print('y'),Chưa khai báo biến,C,"Khi bạn viết print(""y"") hoặc print('y'), máy tính hiểu bạn muốn in chính xác ký tự đó ra. Dấu ngoặc kép giống như một thông báo: ""Này máy, hãy in y xì những gì nằm trong đây""."
+15,Toán tử,DienKhuyet,Toán tử chia lấy phần nguyên là gì ??,8384___77,,,,,//,"Dấu ""//"" dùng để chia lấy phần nguyên"
+16,Toán tử,TracNghiem,Phép tính 5%2 có kết quả là ?,5%2,2,1,3,Lỗi,B,% trả về phần dư.
+17,Toán tử,TracNghiem,5 ** 2 bằng bao nhiêu?,5 ** 2,10,30,2.5,25,D,** là lũy thừa.
+18,Toán tử,TracNghiem,7 % 3 bằng bao nhiêu?,7 % 3,21,1,2.3,Không có đáp án,B,% trả về phần dư.
+19,Biến/Toán tử,TracNghiem,Giá trị cuối của x là gì?,x=8; x=x-3*2+4,6,8,10,12,A,"Nhân trước, rồi trừ, cộng"
+20,Biến/Toán tử,TracNghiem,Giá trị cuối của x?,x=10; x//=3; x+=2,4,5,6,7,B,// lấy phần nguyên
+21,Biến/Toán tử,TracNghiem,In ra gì?,print(2**3//3),2,3,4,6,A,"8//3 = 2, 8 chia lấy nguyên cho 3"
+22,Biến/Toán tử,TracNghiem,Kết quả?,print(5>3>1),TRUE,FALSE,Lỗi,None,A,So sánh chuỗi nếu đúng sẽ nhận giá trị là True
+23,Biến/Toán tử,TracNghiem,In ra gì?,x=5; y=x>3; print(y+2),2,3,TRUE,Lỗi,B,"trong python, True được tính là 1, False được tính là 0"
+24,Biến/Toán tử,TracNghiem,Kết quả là gì?,print( True and False),TRUE,FALSE,1,0,B,"and trả về toán hạng False, khi dùng and phải đảm bảo cả hai điều kiện đều đúng thì mới được nhận giá trị TRUE, chỉ cần một điều kiện sai thì sẽ nhận giá trị False"
+25,Biến/Toán tử,TracNghiem,Kết quả là gì?,print(True or False),0,1,TRUE,FALSE,C,or chỉ cần một trong hai vế là True thì sẽ về giá trị là True
+26,Biến/Toán tử,TracNghiem,Kết quả?,print(not 0+1),TRUE,FALSE,1,Lỗi,B,not 1 → not True=False
+27,Biến/Toán tử,TracNghiem,Giá trị x?,x=3; x*=x==3,0,1,3,Lỗi,C,True → 1
+28,Biến/Toán tử,TracNghiem,In ra gì?,x=1; x=x+x==2; print(x),1,2,TRUE,FALSE,C,RÕ RÀNG THẾ CÒN ĐÒI GIẢI THÍCH
+29,Chuỗi,TracNghiem,"""Py"" + ""thon"" là gì?","""Py"" + ""thon""",PYTHON,Python,LỖI,Khó quá bỏ qua,B,Toán tử + nối chuỗi.
+30,Chuỗi,TracNghiem,Nối hai chuỗi a và b,a ___ b,+,++,Không thể nối,CHỊUU,A,Dùng + để nối chuỗi.
+31,Chuỗi,DienKhuyet,"Lấy ký tự đầu của ""Cat""",a='Cat',,,,,a[0],Chuỗi bắt đầu từ index 0.
+32,Chuỗi,TracNghiem,a[1] là gì,a='Cat',C,a,t,LỖI,B,Index 1 là ký tự thứ 2.
+33,Chuỗi,TracNghiem,In ra gì?,"s=""hello""; print(s[-1])",h,e,o,Lỗi,C,"-1 là cuối, dấu âm là đếm ngược"
+34,Chuỗi,TracNghiem,"len(""Hi"") bằng bao nhiêu?","len(""Hi"")",1,2,3,4,B,Chuỗi có 2 ký tự.
+35,Chuỗi,TracNghiem,"len(""Hello"") bằng bao nhiêu?","len(""Hello"")",3,4,5,6,C,Chuỗi có 5 ký tự.
+36,Chuỗi,DienKhuyet,"Lệnh đếm độ dài của : ""3itech""","___(""3itech"")",,,,,len,len dùng để đếm số phần tử
+37,Chuỗi,DienKhuyet,Lấy độ dài chuỗi,"___(""abc"")",,,,,len,len() đếm số ký tự.
+38,Chuỗi,TracNghiem,"""a"" * 3 cho kết quả gì?","""a"" * 3",aaa,hahaha,LỖI,aaa',A,* lặp chuỗi.
+39,Chuỗi,TracNghiem,"""ha"" * 3 cho kết quả gì?","""ha"" * 3",LỖI,ha*3,hahaha,aaa,C,* lặp chuỗi.
+40,Chuỗi,TracNghiem,Kết quả?,"print(""a"" in ""apple"")",TRUE,FALSE,Lỗi,None,A,Toán tử in
+41,Chuỗi,TracNghiem,In ra gì?,"print(len(""""))",0,1,None,Lỗi,A,Chuỗi rỗng
+42,Chuỗi,SuaLoi,Code sau sai ở đâu?,"a=’hi’
+b=_____
+s=a+b
+print(s)
+ muốn in ra màn hình “ hi ABC”
+","""abc""",abc,Không thể cộng chuỗi,"(""abc')",A,cộng chuỗi thì phải đồng nhất kiểu dữ liệu
+43,Chuỗi,TracNghiem,Code sau sai ở đâu?,"text = 'Hi""",không sai,Sai dấu nháy,sai dấu =,đặt tên biến sai,B,Chuỗi phải mở và đóng cùng dấu.
+44,Chuỗi,SuaLoi,Code sau sai ở đâu,len(5),Len(5),Len('5),len('5'),len['5],C,len() không dùng cho số. len dùng để đếm kí tự trong chuỗi
+45,Chuỗi,TracNghiem,Kết quả của đoạn code Python sau là gì?,"s = ""MachineLearning""
+print(s[10:2:-3])",""" rLi  """," ""rLia ""","""   ""   ","""niL""",A," Bắt đầu lấy từ index 10 ('r'), nhảy lùi 3 bước lấy tiếp index 7 ('L') và index 4 ('i'). Vòng lặp dừng lại vì vị trí tiếp theo là index 1 đã vượt qua giới hạn điểm dừng (Stop = 2)."
+46,Chuỗi,TracNghiem,Kết quả?,"print(""ab""*2+""c"")",ab2c,ababc,abc,Lỗi,B,Nhân rồi nối
+47,Chuỗi,TracNghiem,Kết quả?,"print(""abc""+str(1))",abc1,abc,1abc,Lỗi,A,Ép kiểu
+48,Chuỗi,TracNghiem,In ra gì?,"s=""Python""; print(s[1:4])",Pyt,yth,ytho,tho,B,Cắt [1:4]
+49,Chuỗi,TracNghiem,In ra gì?,"print(""a""+""b""*3)",abbb,a3b,abb,Lỗi,A,* ưu tiên
+50,Chuỗi,TracNghiem,So sánh,"print(""ab"">""aa"")",TRUE,FALSE,Lỗi,None,A,So sánh ký tự
+51,Chuỗi,TracNghiem,In ra gì?,"s=""Python""; print(s[::-1])",Python,nohtyP,Pnohty,Lỗi,B,Đảo chuỗi
+52,Chuỗi,TracNghiem,Kết quả?,"s=""abcdef""; print(s[::2]+s[1::2])",abcdef,acebdf,abcd,Lỗi,A,Ghép chẵn + lẻ
+53,Tuple,DienKhuyet,"Trong Python, kiểu dữ liệu ______ là bất biến (immutable) và được viết trong dấu ngoặc tròn.",,,,,,tuple,"Tuple là một kiểu dữ liệu chuỗi (sequence) bất biến (immutable) trong Python. Một khi được tạo, các phần tử của nó không thể thay đổi, thêm hoặc xóa."
+54,Tuple,DienKhuyet,Điền để lấy phần tử thứ 2 từ tuple,"t = (10, 20, 30, 40)
+second = t[____]",,,,,1,"Chỉ số (index) trong Python bắt đầu từ 0. Vì vậy, phần tử thứ hai trong tuple t có chỉ số là 1."
+55,List,DienKhuyet,Điền để sắp xếp list tăng dần,"nums = [3, 1, 4, 2]
+nums.______()",,,,,sort,Phương thức .sort() sắp xếp các phần tử của list tại chỗ (in-place) theo thứ tự tăng dần mặc định.
+56,List,TracNghiem,Đoạn code sau in ra gì?,"lst = [1, 2, 3]
+lst.append(4)
+lst.insert(1, 9)
+print(lst)","[1, 2, 3, 4, 9]","[9, 1, 2, 3, 4]","[1, 2, 9, 3, 4]","[1, 9, 2, 3, 4]",D,"lst.append(4) thêm số 4 vào cuối list [1,2,3], tạo thành [1,2,3,4]. Sau đó, lst.insert(1,9) chèn số 9 vào vị trí có chỉ số 1 (tức vị trí thứ hai), đẩy các phần tử sau nó sang phải. Kết quả cuối cùng là [1,9,2,3,4]."
+57,List ,TracNghiem,Phương thức nào dùng để thêm phần tử vào cuối danh sách?,,insert(),extend(),append(),push(),C,"Trong số các phương thức của list, .append(value) là phương thức được thiết kế đặc biệt để thêm một phần tử value vào cuối list."
+58,List,TracNghiem,Kết quả của đoạn code khi in ra màn hình là gì?,"t = (10, 20, 30)
+print(t[1] * 2)",40,60,80,100,A,"Chỉ số (index) trong tuple bắt đầu từ 0. Vậy t[1] là phần tử thứ hai, có giá trị 20. t[1] * 2 tương đương với 20 * 2 = 40."
+59,List,TracNghiem,Hàm len() được sử dụng để làm gì?,,Đếm số lượng ký tự trong một chuỗi.,Trả về độ dài (số phần tử) của một đối tượng có thể đếm được.,Tính giá trị tuyệt đối của một số.,Làm tròn số xuống số nguyên gần nhất.,B,"Hàm len() là một hàm tích hợp sẵn (built-in) dùng để trả về độ dài (số lượng phần tử) của một đối tượng có thể đếm được (iterable), như list, tuple, string, dict."
+60,Set ,TracNghiem,Set tự động làm gì với các phần tử trùng lặp?,,Xếp chúng cạnh nhau.,"Chuyển chúng thành một 
+tuple.","Tạo một set mới chỉ chứa 
+các phần tử trùng lặp.","Xóa bớt, chỉ giữ một",D,Một trong những đặc điểm định nghĩa của kiểu dữ liệu set là nó chỉ chứa các phần tử duy nhất. Mọi giá trị trùng lặp sẽ tự động bị loại bỏ khi tạo set.
+61,List,TracNghiem,Kết quả của my_list[-2] là gì?,"my_list = ['p', 'y', 't', 'h', 'o', 'n']
+print(my_list[-2])",o',y',t',n',A,"Chỉ số âm trong list đếm ngược từ cuối: -1 là phần tử cuối ('n'), -2 là phần tử kế cuối ('o')."
+62,List ,TracNghiem,Dòng lệnh sau đây dùng để làm gì?,"[1, 2, 3] + [4, 5]","Tính tổng các phần tử trong 
+hai danh sách.","Nối 2 danh sách lại với
+nhau thành 1 danh sách.","So sánh độ dài của hai 
+danh sách.",Nhân đôi danh sách đầu tiên.,B,"Toán tử +, khi được sử dụng với hai đối tượng list, sẽ thực hiện phép nối (concatenation), tạo ra một list mới chứa tất cả phần tử của cả hai list theo đúng thứ tự."
+63,List ,SuaLoi,"Bạn An muốn thêm số 10 vào cuối danh sách, đoạn code này sửa lại như thế nào để An nhận được kết quả mong muốn?","numbers = [1, 2, 3]
+numbers.add(10)","number.insert(10,2)","number.insert(2, 10)",number.append(10),number.remove(10),C,"Phương thức .add() thuộc về kiểu dữ liệu set. Để thêm phần tử vào cuối một list, ta phải sử dụng phương thức .append()."
+64,Dict,SuaLoi,"Sửa lỗi đoạn code sau để xóa phần tử có key ""temp"" khỏi dictionary","data = {""temp"": 30, ""humidity"": 80}
+data.remove(""temp"")",Không cần sửa,"data.delete(""temp"")",data.clear(),"del data[""temp""]",D,"Phương thức .remove() dùng để xóa phần tử theo giá trị trong list hoặc set. Để xóa một cặp key-value trong dict theo key, ta dùng câu lệnh del hoặc phương thức .pop()."
+65,Set ,DienKhuyet,"Điền để kiểm tra xem ""apple"" có trong set không?","fruits_set = {""apple"", ""banana"", ""cherry""}
+""apple"" ______ fruits_set",,,,,in,"Từ khóa in dùng để kiểm tra tư cách thành viên, trả về True nếu giá trị tồn tại trong tập hợp (set, list, tuple)."
+66,Dict,TracNghiem,Đoạn code sau đây in ra gì?,"d = {""a"": 1, ""b"": 2}
+print(d.get(""c"", 0))",0,None,c,Lỗi KeyError,A ,"Phương thức .get(key, default) của dictionary trả về giá trị tương ứng với key nếu key tồn tại. Nếu không, nó sẽ trả về giá trị default đã chỉ định (trong trường hợp này là 0), mà không gây ra lỗi KeyError."
+67,List,DienKhuyet,Điền phương thức còn thiếu để xóa phần tử cuối cùng khỏi danh sách data và lưu nó vào biến last_item.,"data = [10, 20, 30, 40]
+last_item = data.______()
+print(last_item) 
+# Kết quả: 40",,,,,pop,Phương thức .pop() không có đối số sẽ mặc định xóa và trả về phần tử cuối cùng của list. Phương thức.pop(index) có thể xóa phần tử tại vị trí chỉ định.
+68,List,DienKhuyet,"Đoạn code sau dùng để tạo một list mới chứa bình phương của các số chẵn từ 1 đến 10. Điền lệnh 
+còn thiếu để hoàn thành đoạn code sau ","numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+squares_of_evens = [x**2 ______ x in numbers ______ x % 2 == 0]
+print(squares_of_evens) # Kết quả: [4, 16, 36, 64, 100]",,,,,"for, if","Đây là cú pháp List Comprehension, một cách viết ngắn gọn để tạo list. Cú pháp đầy đủ là: [biểu_thức for phần_tử in trình_tự if điều_kiện]. Ở đây, x**2 là biểu thức, for x in numbers là vòng lặp, và if x % 2 == 0 là điều kiện lọc số chẵn."
+69,Dict,TracNghiem,Kết quả của đoạn code khi in ra màn hình là gì?,"d = {True: ""yes"", 1: ""no"", 1.0: ""maybe""}
+print(len(d))
+print(d[True])","3 và ""yes""",Lỗi vì khóa trùng lặp,"2 và ""no""","1 và ""maybe""",D,"Trong Python, True tương đương với số nguyên 1 về mặt giá trị (True == 1 là True). Tương tự, 1.0 cũng bằng 1. Trong một dictionary, mỗi khóa (key) phải là duy nhất. Khi các giá trị được coi là bằng nhau (True, 1, 1.0), khóa cuối cùng được khai báo (1.0: ""maybe"") sẽ ghi đè lên các khóa trước đó. Vì vậy, dictionary cuối cùng chỉ có 1 cặp khóa-giá trị, và d[True] trả về giá trị ứng với khóa duy nhất đó, là ""maybe""."
+70,Dict,TracNghiem,Đoạn code nào sau đây là đúng để thêm khóa 'new' với giá trị 100 vào dictionary d? ,,"d.add('new', 100)","d.insert('new', 100)",d['new'] = 100,"d.append(('new', 100))",C,Cú pháp chính xác để gán hoặc cập nhật giá trị cho một key trong dictionary là dict[key] = value.
+71,Dict,TracNghiem,Kết quả của len(my_dict) là bao nhiêu?,"my_dict = {'a': 1, 'b': 2, 'a': 3}
+print(len(my_dict))",None,1,2,3,C,"Trong một dictionary, các key phải là duy nhất. Nếu khai báo trùng key, cặpkey-value sau sẽ ghi đè lên cặp trước đó. Vậy my_dict cuối cùng là {'a': 3, 'b': 2} và có độ dài là 2."
+72,Tuple,TracNghiem,Câu nào sau đây về Tuple là SAI?,,Có thể chứa các phần tử thuộc nhiều kiểu dữ liệu khác nhau.,Có thể dùng làm key cho dictionary.,Có phương thức append() để thêm phần tử.,Có thể truy cập phần tử bằng chỉ số.,C,"Tuple là immutable, không có các phương thức làm thay đổi nội dung nhưappend(), remove(), sort()."
+73,List,TracNghiem,Phương thức nào sau đây không phải của đối tượng list trong Python? ,,reverse(),sort(),keys(),count(),C,"keys() là phương thức của đối tượng dictionary, dùng để lấy danh sách các khóa. Các phương thức reverse(), sort(), count() đều là của list."
+74,List,SuaLoi,Dòng nào gây lỗi trong đoạn code sau?,"lst = [1, 2, 3, 4]
+lst.insert(2, 10)
+print(lst)",Dòng 1,Dòng 2 ,Dòng 3,Không có lỗi,D,"Đoạn code này hoàn toàn đúng. Phương thức .insert(index, value) chèn value vào vị trí index trong list. Ở đây, số 10 được chèn vào vị trí có chỉ số 2."
+75,List,TracNghiem,Kết quả của đoạn code sau là gì?,"a = [1, 2]
+b = a
+b.append(3)
+print(a)","[3, 2, 1]","[1, 3, 2]","[1,3]","[1, 2, 3]",D,Phép gán b = a không tạo bản sao mà chỉ tạo thêm một tham chiếu khác (b) đến cùng một đối tượng list (a). Thay đổi qua b sẽ ảnh hưởng trực tiếp đến a.
+76,Numpy,TracNghiem,Thư viện NumPy thường được import với tên viết tắt là gì?,import numpy as ____,nm,np,py,nmp,B,"Theo quy ước chung của cộng đồng lập trình Python, NumPy được import là np."
+77,Numpy,TracNghiem,Hàm nào dùng để tạo mảng NumPy từ một danh sách (list)?,"lst = [1, 2, 3]
+arr = ____(lst)",np.create(),np.object(),np.array(),np.list(),C,np.array() là hàm cơ bản để chuyển đổi list hoặc tuple thành mảng NumPy.
+78,Numpy,TracNghiem,"Thuộc tính nào dùng để kiểm tra kích thước (số hàng, số cột) của mảng?","arr = np.array([[1, 2], [3, 4]])
+print(arr.____)",size,ndim,shape,length,C,"shape trả về một tuple thể hiện kích thước của mảng (ví dụ: (2, 3) cho 2 hàng, 3 cột). size là tổng số phần tử"
+79,Numpy,TracNghiem,Thuộc tính size của mảng trả về giá trị gì?,"arr = np.array([[1, 2, 3], [4, 5, 6]])",Số chiều của mảng,Tổng số phần tử,Kích thước hàng,Kích thước cột,B,size trả về tổng số lượng phần tử có trong mảng (bằng tích các chiều trong shape).
+80,Numpy,TracNghiem,Mảng 1 chiều trong NumPy còn được gọi là gì?,,Scalar,Vector,Matrix,Tensor,B,"Trong đại số tuyến tính và NumPy, mảng 1 chiều thường được coi là Vector"
+81,Numpy,TracNghiem,Mảng sau có bao nhiêu chiều (ndim)?,"arr = np.array([[1, 2], [3, 4]])",1,2,3,4,B,"Mảng này có các phần tử lồng nhau (list trong list), nên nó là mảng 2 chiều (ma trận)."
+82,Numpy,SuaLoi,Đoạn code sau bị lỗi gì?,"import numpy as np
+arr = np.array(1, 2, 3)",Thiếu dấu ngoặc vuông [] bao quanh list,Sai tên hàm,Thiếu thư viện,Không có lỗi,A,"Hàm np.array() nhận vào một object (như list/tuple). Phải viết là np.array([1, 2, 3])"
+83,Numpy,DienKhuyet,Điền vào chỗ trống để in ra kiểu dữ liệu của các phần tử trong mảng.,"arr = np.array([1.5, 2.5])
+print(arr.____)",,,,,dtype,"dtype (data type) là thuộc tính chứa kiểu dữ liệu của các phần tử trong mảng (ví dụ: float64, int32)"
+84,Numpy,TracNghiem,"Kết quả của arr.ndim với mảng arr = np.array([1, 2, 3]) là?",,0,1,2,3,B,"Đây là mảng 1 chiều, nên ndim (number of dimensions) bằng 1."
+85,Numpy,TracNghiem,NumPy array khác Python List ở điểm nào chính nhất?,,Chậm hơn List,Chứa được nhiều kiểu dữ liệu hỗn hợp,Tính toán nhanh hơn và tối ưu bộ nhớ,Không hỗ trợ mảng đa chiều,C,"NumPy array lưu trữ dữ liệu liền kề trong bộ nhớ và cùng kiểu dữ liệu, giúp tính toán nhanh hơn List rất nhiều."
+86,Numpy,TracNghiem,Hàm nào tạo mảng toàn số 0?,,np.empty(),np.ones(),np.zeros(),np.null(),C,np.zeros(shape) tạo mảng với tất cả giá trị là 0
+87,Numpy,TracNghiem,Hàm nào tạo mảng toàn số 1?,,np.zeros(),np.ones(),np.single(),np.eye(),B,np.ones(shape) tạo mảng với tất cả giá trị là 1.
+88,Numpy,TracNghiem,"Hàm np.arange(0, 5) trả về mảng nào?",,"[0, 1, 2, 3, 4, 5]","[1, 2, 3, 4, 5]","[0, 1, 2, 3, 4]","[0, 5]",C,"np.arange(start, stop) tạo mảng từ start đến stop-1 (không bao gồm stop)"
+89,Numpy,"DienKhuyet
+",Điền tham số để tạo mảng các số chẵn từ 0 đến 8.,"arr = np.arange(0, 10, ____)",,,,,2,Tham số thứ 3 của arange là step (bước nhảy). Để lấy số chẵn cần bước nhảy là 2.
+90,Numpy,TracNghiem,"Hàm np.linspace(0, 1, 5) làm gì?",,Tạo 5 số ngẫu nhiên từ 0 đến 1,Tạo mảng từ 0 đến 5 bước nhảy 1,Chia đều khoảng từ 0 đến 1 thành 5 điểm,"""Tạo mảng [0, 1, 5]""",C,"linspace (linear space) chia đoạn [start, stop] thành num điểm cách đều nhau."
+91,Numpy,TracNghiem,"Kết quả của np.ones((2, 3)) là?",,Mảng 1 chiều 6 số 1,"Mảng 2 hàng, 3 cột toàn số 1","Mảng 3 hàng, 2 cột toàn số 1",Lỗi cú pháp,B,"Tham số truyền vào là tuple (2, 3) quy định shape: 2 hàng, 3 cột"
+92,Numpy,SuaLoi,Dòng code sau bị lỗi gì?,"arr = np.arange(0, 5, 0.5)",Step không được là số thực,Không có lỗi,Thiếu tham số start,np.arange không hỗ trợ float,B,np.arange hoàn toàn hỗ trợ bước nhảy là số thực (float). Code này chạy bình thường.
+93,Numpy,DienKhuyet,Điền hàm để tạo mảng đơn vị (identity matrix) kích thước 3x3.,I = np.____(3),,,,,eye,"np.eye(N) tạo ma trận đơn vị kích thước NxN (đường chéo chính là 1, còn lại là 0)"
+94,Numpy,TracNghiem,Mặc định np.zeros(5) tạo ra mảng có kiểu dữ liệu gì?,,int,float,bool,str,B,"Các hàm tạo mảng như zeros, ones mặc định tạo ra kiểu float64 trừ khi chỉ định dtype"
+95,Numpy,DienKhuyet,"Điền phương thức để đổi kích thước mảng từ (2, 3) thành (3, 2).","
+arr = np.zeros((2, 3))
+new_arr = arr.____(3, 2))",,,,,reshape,reshape dùng để thay đổi cấu trúc (shape) của mảng mà không thay đổi dữ liệu
+96,Numpy,TracNghiem,Phép toán arr * 2 thực hiện điều gì?,"arr = np.array([1, 2, 3])",Nối mảng arr thêm 1 lần nữa,Nhân từng phần tử của arr với 2,Lỗi,Tạo mảng 2 chiều,B,NumPy hỗ trợ Vectorization: các phép toán với vô hướng (scalar) sẽ áp dụng lên từng phần tử
+97,Numpy,TracNghiem,Kết quả của phép cộng hai mảng a + b?,"a = np.array([1, 2])
+b = np.array([3, 4])
+","[1, 2, 3, 4]","[4, 6]","[3, 8]",Lỗi,B,"Phép cộng + trong NumPy là cộng từng phần tử tương ứng (element-wise): 1+3=4, 2+4=6"
+98,Numpy,TracNghiem,Biểu thức arr > 3 trả về gì?,"arr = np.array([1, 5, 2])",Các số lớn hơn 3: [5],"Mảng Boolean: [False, True, False]",Chỉ số các phần tử > 3: [1],Lỗi,B,"Phép so sánh trả về một mảng Boolean cùng kích thước, với True ở vị trí thỏa mãn điều kiện."
+99,Numpy,DienKhuyet,Điền để lọc lấy các phần tử lớn hơn 5,"arr = np.array([3, 8, 2, 9])
+result = arr[arr ____ 5]
+",,,,,>,Cú pháp Boolean Indexing: arr[condition]. Ở đây điều kiện là arr > 5
+100,Numpy,TracNghiem,Đoạn code sau làm gì?,x[x > 3] = 0,Xóa các phần tử > 3,Thay thế các phần tử > 3 bằng 0,Lấy ra các phần tử > 3,Lỗi cú pháp,B,Đây là gán giá trị có điều kiện: tìm các vị trí > 3 và gán chúng bằng 0
+101,Numpy,TracNghiem,Hàm nào tính tổng các phần tử trong mảng?,,np.total(),np.add(),np.sum(),"np.count()	",C,np.sum(arr) trả về tổng giá trị các phần tử
+102,Numpy,SuaLoi,Phép toán nào KHÔNG thực hiện trên từng phần tử (element-wise)?,,a * b,a / b,a-b,a.dot(b),D,a * b là nhân từng phần tử. a.dot(b) là tích vô hướng (dot product) hoặc nhân ma trận.
+103,Numpy,DienKhuyet,Điền hàm tính căn bậc hai của từng phần tử.,"arr = np.array([4, 9, 16])
+sqrt_arr = np.____(arr)""
+",,,,,sqrt,np.sqrt() tính căn bậc hai cho từng phần tử của mảng
+104,Numpy,TracNghiem,"Kết quả của np.array([1, 2]) * np.array([3, 4])?",,"[3, 8]","[4, 6]",11,"[1, 2, 3, 4]",A,"Phép nhân * là element-wise: 1*3=3, 2*4=8"
+105,Numpy,TracNghiem,Điều gì xảy ra nếu cộng 2 mảng khác kích thước không tương thích?,"a = np.zeros(3)
+b = np.zeros(4)
+c = a + b
+",Tự động cắt bớt mảng dài,Tự động điền 0 vào mảng ngắn,Báo lỗi ValueError,Cộng phần tử đầu tiên,C,"NumPy không thể cộng 2 mảng khác kích thước (trừ khi thỏa mãn quy tắc Broadcasting). (3,) và (4,) không tương thích -> Lỗi."
+106,Numpy,TracNghiem,"Để truy cập phần tử ở hàng 0, cột 1 của mảng 2 chiều arr, cú pháp nào đúng?",,arr[0][1],"arr[0, 1]",Cả hai đều đúng,"arr(0, 1)",C,"NumPy hỗ trợ cả arr[0][1] (kiểu list) và arr[0, 1] (tối ưu hơn)"
+107,Numpy,TracNghiem,Cú pháp arr[:] nghĩa là gì?,,Lấy phần tử cuối cùng,Sao chép toàn bộ mảng (view),Lấy phần tử đầu tiên,Làm rỗng mảng,B,Dấu hai chấm : nghĩa là lấy tất cả phần tử trong chiều đó (slicing)
+108,Numpy,DienKhuyet,Điền để lấy 3 phần tử đầu tiên của mảng.,"arr = np.array([10, 20, 30, 40, 50])
+first_three = arr[____:3]
+",,,,,0,"Slicing start:stop. Để lấy 3 phần tử đầu (index 0, 1, 2), stop là 3. Start mặc định là 0, có thể điền 0 hoặc bỏ trống"
+109,Numpy,TracNghiem,Kết quả của arr[-1] là gì?,"arr = np.array([10, 20, 30])",10,30,Lỗi,0,B,Chỉ số âm -1 truy cập phần tử cuối cùng của mảng.
+110,Numpy,SuaLoi,Đoạn code sau in ra gì?,"arr = np.array([1, 2, 3, 4, 5])
+print(arr[1:4])
+","[1, 2, 3]","[2, 3, 4]","[2, 3, 4, 5]","[1, 2, 3, 4]",B,"Slice 1:4 lấy index 1, 2, 3. Giá trị tương ứng là 2, 3, 4"
+111,Numpy,TracNghiem,"Theo bài tập trong slide, cách tạo mảng 9 số cách đều từ 0 đến 29?",,"np.arange(0, 30, 9)","np.linspace(0, 29, 9)",np.array(range(29)),np.zeros(9,B,"np.linspace(start, stop, num) tạo đúng num điểm dữ liệu cách đều nhau."
+112,Numpy,DienKhuyet,Điền phép toán để bình phương từng phần tử của mảng x.,"x = np.array([1, 2, 3])
+x_squared = x ____ 2
+",,,,,**,"Trong Python và NumPy, toán tử lũy thừa là **"
+113,Numpy,TracNghiem,Cách nào nhân đôi giá trị mảng x sử dụng phép cộng?,,x + 2,x + x,sum(x),x.add(x),B,"x + x sẽ cộng từng phần tử của x với chính nó, tương đương nhân đôi."
+114,Numpy,TracNghiem,Cách nào nhân đôi giá trị mảng x sử dụng phép nhân?,,x * x,x * 2,x ** 2,x.dot(2),B,x * 2 nhân từng phần tử với số vô hướng 2.
+115,Numpy,TracNghiem,"Kết quả của np.array([1, 2, 3]) < 2?",,"[True, False, False]","[False, True, True]",[1],Lỗi,A,
+116,Ham ,TracNghiem,Từ khóa nào dùng để định nghĩa hàm trong Python?,,func,def,function ,define,B,"def là từ khóa cố định trong Python dùng để bắt đầu định nghĩa một hàm, tương tự như function trong một số ngôn ngữ khác."
+117,Ham ,DienKhuyet,Điền để định nghĩa hàm say_hello,"______ say_hello():
+    print(""Hello"")",,,,,def,"Từ khóa def là bắt buộc để bắt đầu khai báo một hàm trong Python, theo sau là tên hàm và cặp dấu ngoặc đơn."
+118,Ham ,DienKhuyet,Điền để hàm trả về tổng a và b,"def add(a, b):
+    ______ a + b",,,,,return,Từ khóa return được sử dụng bên trong hàm để kết thúc hàm và gửi một giá trị trở lại nơi gọi hàm.
+119,Ham ,TracNghiem,Lệnh nào dùng để trả về giá trị từ hàm?,,break,exit ,return ,yield,C,return là từ khóa duy nhất trong Python dùng để chỉ định giá trị mà một hàm sẽ trả về khi nó được gọi.
+120,Ham ,DienKhuyet,Biến được khai báo bên trong một hàm gọi là biến ______ và chỉ có thể truy cập được trong hàm đó.,,,,,,cục bộ,Biến cục bộ (local variable) chỉ tồn tại và có thể truy cập được bên trong hàm nơi nó được khai báo. Nó bị hủy khi hàm kết thúc.
+121,Ham,TracNghiem,Khi nào cần sử dụng từ khóa pass trong định nghĩa hàm?,,Khi hàm cần trả về giá trị,Khi muốn hàm in ra một thông báo,Khi hàm có quá nhiều tham số,"Khi muốn hàm không làm gì cả, 
+chỉ giữ chỗ để tránh lỗi cú pháp",D,"pass là câu lệnh giữ chỗ, dùng khi chưa viết nội dung hàm nhưng vẫn muốn chương trình chạy mà không bị lỗi."
+122,Ham ,TracNghiem,Kết quả được in ra màn hình là gì?,"def square(x):
+    return x * x
+
+result = square(4)
+print(result)",4,8,16,None,C,"Hàm square nhận một số x và trả về giá trị của x * x. Với x = 4, kết quả là 4 * 4 = 16. Giá trị này được gán cho biến result và in ra."
+123,Ham,TracNghiem,"Hàm pow(2, 3) trả về kết quả gì?",,8,9,10,12,A,"Hàm tích hợp pow(x, y) trả về x mũ y (x^y). 2^3 = 2*2*2 = 8."
+124,Ham ,TracNghiem,Kết quả của đoạn đoạn code là gì?,"def add(a, b=5):
+    return a + b
+print(add(10))",10,None,15,Lỗi vì thiếu đối số,C,"Hàm add có tham số b được gán giá trị mặc định là 5. Khi gọi add(10), chỉ có a được cung cấp, vì vậy b lấy giá trị mặc định. Kết quả là 10 + 5 = 15."
+125,Ham,TracNghiem,Biến cục bộ và biến toàn cục khác nhau chủ yếu ở đâu?,,Kiểu dữ liệu,Phạm vi sử dụng,Tốc độ truy xuất,Cách khai báo,B,"Biến cục bộ chỉ dùng trong hàm chứa nó, biến toàn cục dùng được ở mọi nơi trong chương trình."
+126,Ham ,TracNghiem,Kết quả được in ra màn hình là gì?,"x = 100
+def change():
+    x = 200
+change()
+print(x)",100,200,300,Lỗi,A,"Biến x = 100 được khai báo ở phạm vi toàn cục. Biến x = 200 bên trong hàm change() là một biến cục bộ mới, chỉ tồn tại trong hàm. Nó không làm thay đổi biến toàn cục x. Vì vậy, print(x) ở phạm vi toàn cục vẫn in ra 100."
+127,Ham ,TracNghiem,Lỗi gì đang xảy ra với đoạn code này?,"def add(a, b):
+    result = a + b
+    return result
+print(add(5))",Lỗi cú pháp (Syntax Error).,Lỗi thiếu đối số,Lỗi tên biến chưa định nghĩa.,"Không có lỗi, chương trình chạy bình thường.",B,"Hàm add được định nghĩa với hai tham số bắt buộc (a và b). Khi gọi add(5), chỉ có một đối số được cung cấp, dẫn đến lỗi thiếu đối số vị trí (TypeError)."
+128,Ham,TracNghiem,"Khi gọi hàm với loc_so_chan([1, 2, 3, 4, 5, 6]), kết quả trả về là gì?","def loc_so_chan(danh_sach):
+    ket_qua = []
+    for so in danh_sach:
+        if so % 2 == 0:
+            ket_qua.append(so)
+    return ket_qua","[1, 3, 5]
+","[2, 4, 6]","[1, 2, 3, 4, 5, 6]",[ ],B,"Hàm này duyệt qua từng số trong danh sách, kiểm tra xem số đó có chia hết cho 2không (số chẵn), nếu có thì thêm vào danh sách ket_qua. Các số chẵn trong danh sách là 2, 4, 6.
+
+"
+129,Ham ,SuaLoi,"Phải sửa dòng lệnh nào để hàm in ra ""Hello""?","def say_hello
+    print(""Hello"")
+say_hello()",Dòng 3,Dòng 1,Dòng 2,Không có lỗi ,B,"Khai báo hàm phải luôn kết thúc bằng một dấu hai chấm "":"" trước khi bắt đầu thân hàm. Thân hàm phải được thụt lề."
+130,Ham ,SuaLoi,Sửa lỗi để hàm nhận tham số.,"def greet(name, age):
+    print(Tên: {name}, Tuổi: {age}"")
+greet(""An"", 20, ""Hà Nội"")",Không sử dụng hàm def để khai báo hàm nữa,"Không có lỗi, chương trình chạy bình thường.",Xóa tham số thứ 3 khi nhập liệu,"Đổi ""Hà Nội"" thành cụm từ khác",C,"Khi gọi một hàm, số lượng đối số (arguments) được truyền vào phải khớp với số lượng tham số (parameters) mà hàm đó định nghĩa. Ở đây, hàm greet chỉ định nghĩa 2 tham số (name, age), nên chỉ có thể truyền 2 đối số."""
+131,Ham,TracNghiem,Kết quả của đoạn code sau là gì? (Chú ý thứ tự tham số),"def greet(name, message=""Hello""):
+return f""{message}, {name}!""
+print(greet(message=""Hi"", name=""An""))","Hello, An!","Hi, An!","Hello, An","Hi, An",B,"Khi truyền tham số theo tên (keyword arguments), thứ tự không còn quan trọng. Python sẽ dựa vào tên tham số (message và name) để gán giá trị chính xác."
+132,Ham,TracNghiem,Kết quả của đoạn code sau là gì?,"x = 10
+def func():
+    global x
+    x = 20
+func()
+print(x)",20,Error,None,10,A,"Từ khóa global cho phép hàm thay đổi giá trị biến toàn cục x. Sau khi gọi func(), x trở thành 20."
+133,Ham,TracNghiem,Hàm lambda nào sau đây tính tổng hai số a và b?,,"lambda a, b: a * b","lambda a, b: a + b","lambda a, b: a - b","lambda a, b: a / b",B,"Cú pháp lambda: lambda tham_số: biểu_thức. Biểu thức a + b chính là phép tính tổng.
+"
+134,Ham,DienKhuyet,Điền từ khóa còn thiếu để hàm có thể trả về nhiều giá trị cùng lúc.,"def get_coordinates():
+x = 10
+y = 20
+______ x, y
+a, b = get_coordinates()
+print(a, b) ",,,,,return,"Từ khóa return có thể trả về một bộ giá trị (tuple). Khi gán a, b = get_coordinates(), Python sẽ tự động ""unpack"" tuple trả về."
+135,Ham ,SuaLoi,Dòng nào gây lỗi trong đoạn code sau?,"def greet(name):
+    print(""Hello"", name)
+greet(""Mai"")",Không có lỗi,Dòng 1,Dòng 2,Dòng 3,A,Đoạn code này hoàn toàn đúng cú pháp. Hàm greet được định nghĩa và gọi với một đối số chuỗi phù hợp.
+136,Ham,TracNghiem,Giá trị của result sau khi thực thi đoạn code dưới đây là bao nhiêu? ,"def modify(lst):
+lst = [100, 200] 
+return lst
+my_list = [1, 2, 3]
+result = modify(my_list)
+print(my_list is result)
+print(my_list)
+print(result)","False
+[100, 200]","True
+[1, 2, 3]","False
+[1, 2, 3]
+[100, 200]","True
+[1, 2, 3]
+[100, 200]",C,"Trong hàm, lst = [100, 200] tạo một đối tượng list mới và gán tham chiếu cục bộ lst tới nó. Nó không làm thay đổi đối tượng list gốc mà my_list đang trỏ tới. 
+Vì vậy, my_list giữ nguyên, result trỏ đến list mới. is so sánh identity nên cho False."
+137,If/Else,TracNghiem,So sánh bằng dùng toán tử nào?,x ___ 5,=,==,=+,-=,B, dùng để so sánh==
+138,If/Else,TracNghiem,"x=0, x==0 là gì?",x == 0,TRUE,FALSE,Lỗi,0,A,0 bằng 0. là đúng nên trả về TRUE
+139,If/Else,TracNghiem,"x=3, x>5 là gì?",x > 5,FALSE,TRUE,3,5,A,3 không lớn hơn 5.
+140,If/Else,DienKhuyet,"In ra màn hình ""OK""","___(""OK"")",,,,,print,print() dùng để in.
+141,If/Else,DienKhuyet,In ra OK nếu x>0,"if x > 0:
+ ___(""OK"")",,,,,print,print() dùng để in.
+142,If/Else,DienKhuyet,Nếu x>=10 in OK,"if x ___ 10:
+ print(""OK"")",,,,,>=," khi so sánh : Lớn hơn hoặc bằng dùng >=, bé hơn hoặc bằng dùng <=, khi bằng nhau dùng =="
+143,If/Else,DienKhuyet,"Điền vào chổ còn thiếu thỏa mãn điều kiền sao nếu x là số nhỏ hơn hoặc bằng 10 in abc, x là số từ 11 đến 100 in ABC, lớn hơn 100 in ABCabc","if 0<x<=10:
+ print('abc')
+elif  x<=100:
+print(‘ABC’)
+_____
+ print(‘ABCabc’)
+
+",,,,,else,"sau if là điều kiện, python sẽ chạy tuần tự nếu không thỏa mãn điều kiện sẽ tiếp tục dò điều kiện tiếp theo.elif mang ý nghĩ là điều kiện ngoài điều kiện if trước đó nhưng vẫn mang điều kiện của chính nó. else là các trường hợp còn lại"
+144,If/Else,DienKhuyet,Điền vào chỗ còn thiếu,"if x>0:
+ print(x)
+___:
+ print(0)",,,,,else,else chạy khi if sai.
+145,If/Else,SuaLoi,Câu lệnh sau sẽ có kết quả như thế nào,if x > 3 print(x),:,;,"""",',B,if luôn có dấu :
+146,If/Else,SuaLoi,Câu lệnh sau sẽ có kết quả như thế nào,if x > 3 prnt(x),r,i,KHÔNG THIẾU,t,A,Nhớ viết đúng cú pháp nha ní
+147,If/Else,SuaLoi,Câu lệnh sau sai ở đâu,if x = 5:,IF phải viết hoa,thiếu dấu(),dùng toán tử sai,không sai,C,So sánh phải dùng ==
+148,If/Else,TracNghiem,Toán tử AND là gì?,"x = 5
+print(x > 0 and x < 10)",FALSE,TRUE,CODE SAI,thiếu dấm : khi đặt điều kiện,A,and kết hợp điều kiện.
+149,If/Else,TracNghiem,Câu lệnh sau sẽ có kết quả như thế nào,"x=3
+if x>1:print(""True"")
+else : print(""False"")",TRUE,FALSE,True    ,False  ,C,3 lớn hơn 1. nên thực hiện câu lệnh print(''True') in ra màn hình kí tự trong dấu nháy
+150,If/else,TracNghiem,In ra gì?,"x=2; if x==1:print(""A""); elif x==2:print(""B"")",A,B,C,Lỗi,B,elif
+151,If/else,TracNghiem,In ra gì?,"x=0; if not x==1:print(""A"")",A,FALSE,Không in,Lỗi,A,not (x==1)
+152,If/else,TracNghiem,In ra gì?,"x=0; if x:print(""A""); else:print(""B"")",A,B,Không in,Lỗi,B,0 là False
+153,If/else,TracNghiem,In ra gì?,"x=-1; if x:print(""A"")",A,FALSE,Không in,Lỗi,A,≠0 là True
+154,If/else,TracNghiem,Kết quả?,"x=3; if x%2:print(""A"")",A,FALSE,Không in,Lỗi,A,1 là True
+155,If/else,TracNghiem,Kết quả?,"x=""""; if not x:print(""A"")",A,FALSE,Không in,Lỗi, B,Chuỗi rỗng False
+156,If/else,TracNghiem,In ra gì?,"x=1; if x and x==1:print(""A"")",A,FALSE,Không in,Lỗi,A,and logic
+157,If/else,TracNghiem,Kết quả?,"x=2; if x>1: if x>3:print(""A""); else:print(""B"")",A,B,Không in,Lỗi,B,else gắn if trong
+158,If/else,TracNghiem,Kết quả?,"x=5; if x>3: if x<5:print(""A""); else:print(""B"")",A,B,Không in,Lỗi,B,else của if con
+159,If/else,TracNghiem,Kết quả?,"x=1; if x==1 or x==2 and x==3:print(""A""); else:print(""B"")",A,B,Không in,Lỗi,A,and ưu tiên
+160,Vong lap,SuaLoi,Lỗi gì làm cho đoạn code sau bị sai?,"for i in range(5)
+    print(i)",Không có lỗi,Sử dụng lên print sai,"Thiếu dấu "":""",Sử dụng range sai mục đích,C,"Cú pháp của vòng lặp for yêu cầu có dấu hai chấm "":"" ở cuối dòng khai báo để báo hiệu bắt đầu một khối lệnh mới."
+161,Vong lap,SuaLoi,Nhận xét chung về lỗi của những dòng lệnh if- elif - else trong đoạn code sau,"score = 85
+if score >= 90
+    print(""Giỏi"")
+elif score >= 70
+    print(""Khá"")
+elif score >= 50
+    print(""Trung bình"")
+else
+    print(""Yếu"")",Sử dụng lệnh print,"Thiếu dấu "":""",Không có lỗi,Thụt đầu dòng ,B,"Tất cả các câu lệnh điều kiện (if, elif, else) trong Python đều phải kết thúc bằng dấu hai chấm "":""."
+162,Vong lap,DienKhuyet,Điền để lặp qua các số từ 0 đến 4,"for i in ______(5):
+    print(i)",,,,,range,"Hàm range(n) tạo ra một chuỗi số nguyên từ 0 đến n-1, thường được sử dụng để kiểm soát số lần lặp của vòng lặp for."
+163,Vong lap,TracNghiem,Vòng lặp while kiểm tra điều kiện khi nào?,,Trước mỗi lần lặp,Sau mỗi lần lặp,"Chỉ một lần giữa các vòng
+lặp",Không bao giờ kiểm tra,A,"Vòng lặp while hoạt động theo nguyên tắc 'kiểm tra trước, thực thi sau'. Điều kiện được đánh giá ngay khi bắt đầu mỗi lượt lặp. Nếu sai ngay từ đầu, khối lệnh có thể không được thực thi lần nào."
+164,Vong lap,TracNghiem,Lệnh break dùng để,,Thoát khỏi tất cả các hàm,"Bỏ qua lượt lặp hiện tại và 
+chuyển sang lượt kế tiếp.",Tạm dừng chương trình,Thoát khỏi vòng lặp,D,"Lệnh break cung cấp một cách để 'phá vỡ' (break out of) vòng lặp sớm, ngay cả khi điều kiện lặp vẫn còn đúng."
+165,Vong lap,TracNghiem,Vòng lặp này chạy bao nhiêu lần?,"i = 0
+while i < 4:
+    print(i)
+    i += 1",Vô hạn ,4 lần,5 lần,6 lần,B,"Vòng lặp bắt đầu với i=0. Nó sẽ in và tăng i lên cho đến khi i=4. Lần lặp cho i=4: in 4, tăng lên 5, điều kiện 5 < 4 sai, dừng lại. Tổng cộng thực thi 4 lần (i=0,1,2,3,4)."
+166,Vong lap,TracNghiem,Đoạn code sau lặp bao nhiêu lần?,"for i in range(2, 8, 2):
+    print(i)",2 lần,3 lần,4 lần,6 lần,B,"range(2, 8, 2) tạo ra chuỗi: 2, 4, 6. Vòng lặp for sẽ lặp qua từng giá trị này, tổng cộng 3 lần lặp."
+167,Vong lap,TracNghiem,Số lần in ra kết quả là bao nhiêu?,"for i in range(3):
+    for j in range(2):
+        print(i, j)",3 lần,6 lần,5 lần,7 lần,B,"Vòng lặp ngoài (for i) chạy 3 lần (i=0,1,2). Với mỗi giá trị i, vòng lặp trong (for j) chạy 2 lần (j=0,1). Vậy lệnh print được thực thi tổng cộng 3 * 2 = 6 lần."
+168,Vong lap,DienKhuyet,Điền giá trị còn thiếu để vòng lặp while này chạy đúng 3 lần.,"count = 0
+while count ______ 3:
+print(""Lặp"")
+count += 1",,,,,<,"Vòng lặp khởi đầu với count=0. Nó sẽ chạy khi count < 3 (tức là 0, 1, 2). Khi count trở thành 3, điều kiện sai và dừng. Vậy tổng cộng 3 lần."
+169,Vong lap,DienKhuyet,Điền dòng code còn thiếu để code có thể chạy hoàn chỉnh,"total = 0
+i = 1
+while i <= 5:
+    if i % 2 == 0:
+        total += i
+    _____________",,,,,i += 1,"Để tránh vòng lặp vô hạn, biến đếm i trong vòng lặp while phải được cập nhật (tăng/giảm) sao cho điều kiện lặp cuối cùng trở thành False. Ở đây cần i += 1."
+170,Vong lap,DienKhuyet,Điền để thoát vòng lặp khi i = 5,"i = 0
+while i < 10:
+    if i == 5:
+        ______
+    i += 1",,,,,break,"Lệnh break được sử dụng để thoát hoàn toàn khỏi vòng lặp (for hoặc while) ngay lập tức, bất kể điều kiện lặp."
+171,Vong lap,SuaLoi,Để bỏ qua số chẵn trong vòng lặp thì đoạn code này sai ở đâu?,"for i in range(5):
+    if i % 2 == 0:
+    continue
+    print(i)","Thục lề dòng lệnh""continue""","Bỏ lệnh ""continue""","Bỏ bớt một dấu ""=""",Không có lỗi sai.,A,"Trong Python, các khối lệnh (như sau if, for, while) được xác định bằng thụt lề. Lệnh continue phải được thụt lề chính xác bên dưới lệnh if để thuộc về khối lệnh đó."
+172,Vong lap,SuaLoi,Sửa lỗi để vòng lặp lặp vô hạn,"count = 0
+while count < 5:
+    print(count)",Sửa giá trị của count = 1,"Không cần sửa, chương trình chạy bình thường","Bổ sung thêm dòng ""count += 1""",Không thụt lề của lệnh print,C,"Đây là vòng lặp while vô hạn vì giá trị của count luôn là 0 và không bao giờ thay đổi, khiến điều kiện count < 5 luôn đúng. Cần tăng count trong mỗi lần lặp."
+173,Vong lap,TracNghiem,"Khi sử dụng vòng lặp for với range(), phát biểu nào sau đây là SAI?",,range(5) tạo ra một danh sách chứa 5 phần tử.,"range(1, 5) sẽ tạo ra các số 1, 2, 3, 4.","range(0, 10, 2) tạo ra các số chẵn từ 0 đến 8.","range(5, 0, -1) tạo ra các số từ 5 về 1.",A,"range(5) không tạo ra một danh sách, mà tạo ra một đối tượng range – một trình tự (sequence) nhẹ, tiết kiệm bộ nhớ."
+174,Vong lap,DienKhuyet,"Điền giá trị bước nhảy (step) còn thiếu để vòng lặp in ra các số giảm dần, cách 2 đơn vị.","for i in range(5, 0, ______):
+print(i) 
+# Kết quả: 5, 3, 1",,,,,-2,"Hàm range(start, stop, step) có thể nhận step là số âm để đếm ngược. Ở đây, bắt đầu từ 5, kết thúc trước 0, mỗi lần giảm 2."
+175,Vong lap,TracNghiem,Kết quả của đoạn code khi in ra màn hình là gì?,"x = 5
+while x > 0:
+    x -= 2
+    print(x, end="" "")",5 3 1,3 1,3 1 -1,5 3 1 -1,C,"Ban đầu x=5. Lần lặp 1: x -= 2 → x=3, in ""3 "". Lần lặp 2: x=3-2=1, in ""1 "". Lần lặp 3: x=1-2=-1, in ""-1 "". Lần lặp 4: điều kiện -1 > 0 sai, dừng."
+176,Vong lap,TracNghiem,Kết quả của đoạn code khi in ra màn hình là gì?,"nums = [2, 4, 6, 8]
+sum_even = 0
+for n in nums
+    if n % 4 == 0:
+        sum_even += n
+print(sum_even)",10,14,12,ERROR,D,"Đoạn code có lỗi cú pháp nghiêm trọng. Dòng for n in nums thiếu dấu hai chấm "":"" ở cuối, khiến trình thông dịch Python không thể hiểu cấu trúc vòng lặp. Chương trình sẽ dừng và báo lỗi SyntaxError ngay tại dòng này."
+177,Vong lap,TracNghiem,Vòng lặp for chạy bao nhiêu lần?,"count = 0
+for i in range(1, 6):
+    if i % 2 == 0:
+        continue
+    count += 1
+print(count)",0 lần,3 ần,7 lần,5 lần,D,"Vòng lặp for chạy từ 1 đến 5, vậy vòng lặp thực thi khối lệnh đầu (kiểm tra if) đúng 5 lần. Lệnh continue chỉ bỏ qua lệnh count += 1, không bỏ qua lượt lặp."
+178,Vong lap,TracNghiem,Kết quả của total sau vòng lặp là bao nhiêu?,"total = 0
+for i in range(5):
+if i == 2:
+continue
+total += i",6,7,8,9,B,"Vòng lặp chạy với i=0,1,2,3,4. Khi i == 2, lệnh continue bỏ qua total += i. Vậy total = 0+1+3+4 = 7."
+179,Vong lap,TracNghiem,Đoạn code này in ra gì?,"for i in range(3):
+pass
+print(i)",0,1,2,3,C,Biến i được tạo trong vòng lặp for vẫn tồn tại và có thể truy cập được sau khi vòng lặp kết thúc. Giá trị cuối cùng được gán cho i là 2 (phần tử cuối của range(3)).
+180,Vong lap,SuaLoi,Đoạn code dùng để tính tổng từ 1 đến n. Liệu có thể in ra kết quả đúng với yêu cầu không?,"n = 5
+total = 0
+for i in range(1, n): 
+total += i
+print(total) ","Không, phải sửa n thành n+1","Có, hoàn toàn có thể in ra
+đúng yêu cầu","Không, vì yêu cầu này
+không thực hiện được","Không, phải sửa n thành n-1",D,"Hàm range(start, stop) tạo dãy số từ start đến stop-1. Để bao gồm cả số n, ta cần dừng ở n+1."
+181,Vong lap,SuaLoi,Sửa lỗi để đếm ngược từ 5 về 1,"i = 5
+while i >= 1:
+    print(i)
+    i =+ 1","Không cần sửa, chương trình vẫn chạy.",i>=1,i+=1,i-=1,D,"i =+ 1 thực chất là phép gán i = +1 (gán giá trị dương 1). Để giảm giá trị của i đi 1, cần sử dụng toán tử trừ gán -=."
+182,Vong lap,SuaLoi,Sửa lỗi đoạn code sau để có thể in ra kết quả,"for i in range(0, 9, step=2):
+    print(i)","range(0,7,9)","rannge(0, 9, 2)",error,"range(0, 9, 2)",D,"Khi sử dụng hàm range(start, stop, step), các tham số được truyền theo vị trí, không phải theo tên tham số. Cú pháp đúng là range(0, 9, 2)."
+183,Vong lap,TracNghiem,Vòng lặp sau sẽ chạy bao nhiêu lần?,"i = 10
+while i > 0:
+    print(i)
+i //= 2 ",1 lần,2 lần ,3 lần ,4 lần,D,"Lần 1: i=10, in 10, i=5. 
+Lần 2: i=5, in 5, i=2. 
+Lần 3: i=2, in 2, i=1. 
+Lần 4: i=1, in 1, i=0. 
+Lần 5: i=0, điều kiện 0>0 sai, dừng."
+184,Vong lap,TracNghiem,Kết quả của biến result sau khi chạy đoạn code là gì? ,"result = []
+for i in range(5):
+    if i == 10:
+break
+else:
+    result.append(""Loop completed"")
+print(result)",ERROR,"[5, 'Loop completed']",['Loop completed'],"[9, 'Loop completed']",C,"Mệnh đề else gắn với vòng lặp for chỉ được thực thi khi vòng lặp kết thúc một cách bình thường (không bị ngắt bởi break). Ở đây, vòng lặp chạy hết 5 lần mà không gặp break (vì i không bao giờ bằng 10), nên khối else được thực thi."
+185,Vong lap,TracNghiem,Đoạn code sau sẽ in ra gì?,"for i in range(3): 
+if i == 5: 
+    break 
+else: 
+    print(""Không tìm thấy số 5"")",Không tìm thấy số 5 ,1,Error,2,A,"Vòng lặp for chạy với i = 0, 1, 2. Điều kiện i == 5 không bao giờ xảy ra,nên lệnh break không được gọi. Vì vòng lặp kết thúc bình thường (không break), khối else được thực thi."
+186,Vong lap,TracNghiem,Vòng lặp while này sẽ chạy bao nhiêu lần?,"x = 256 
+count = 0 
+while x > 1: 
+    x = x // 2  
+count += 1 
+print(count)",6 lần,7 lần,8 lần ,9 lần,C,"Đây là mô phỏng thuật toán tìm kiếm nhị phân. Bắt đầu với x=256. Mỗi lần lặp, x giảm một nửa: 256→128→64→32→16→8→4→2→1. Khi x=1, điều kiện sai, dừng. Đã thực hiện 8 lần chia. "
+187,Vong lap,TracNghiem, Câu lệnh nào sau đây tạo ra một vòng lặp for chạy đúng 3 lần?,,"for i in [1, 2, 3]:",for i in range(3):,"for i in (0, 1, 2, 3):",Cả A và B đều đúng.,D,"A. List [1, 2, 3] có 3 phần tử, nên vòng lặp for sẽ chạy 3 lần.
+B. Hàm range(3) tạo ra dãy số 0, 1, 2 (3 số), nên vòng lặp cũng chạy 3 lần.
+Vì cả A và B đều tạo vòng lặp chạy 3 lần, nên D là đáp án đúng."
+188,Vong lap,TracNghiem,Đâu là ưu điểm chính của việc sử dụng vòng lặp for so với while trong Python?,,"Vòng lặp for có thể chạy 
+nhanh hơn while 
+trong mọi trường hợp.","Vòng lặp for giúp tránh được 
+nguy cơ tạo ra vòng lặp 
+vô hạn do quên cập nhật 
+biến điều kiện.","Vòng lặp for có thể xử lý 
+được các điều kiện 
+phức tạp hơn while.","Vòng lặp for tiêu thụ 
+ít bộ nhớ hơn while.",B,"Vòng lặp for tự động duyệt hết các phần tử trong một tập hợp (list, range, ...) rồi dừng. Vòng lặp while phải tự tay tăng/giảm biến điều kiện, nếu quên sẽ gây ra vòng lặp vô hạn."
+189,Vong lap,TracNghiem,"Tổng số lần lệnh print(""*"") được thực thi trong đoạn code sau là bao nhiêu?","count = 0
+for i in range(10):
+    if i % 3 == 0:
+        continue
+for j in range(i):
+     if j % 2 == 0:
+         continue
+print(""*"")
+count += 1
+print(f""Tổng: {count}"")",10,12,14,15,B,"- Vòng ngoài (i): chạy 10 lần, bỏ qua khi i chia hết cho 3 (i=0,3,6,9). Vậy i thực sự vào vòng trong là: 1,2,4,5,7,8.
+- Vòng trong (j): với mỗi i, j chạy từ 0 đến i-1. Lệnh print chỉ chạy khi j không chia hết cho 2 (j lẻ).
+- Tính toán: i=1 (j lẻ: 0→ Không có) = 0. 
+i=2 (j=1) = 1. 
+i=4 (j=1,3) = 2. 
+i=5 (j=1,3) = 2. 
+i=7 (j=1,3,5) = 3. 
+i=8 (j=1,3,5,7) = 4. 
+Tổng: 0+1+2+2+3+4 = 12."
+190,File,TracNghiem,Hàm open() mặc định mở file ở chế độ nào nếu không ghi mode?,open('file.txt'),Read (r),Write (w),Append (a),Binary (b),A,Mặc định mode là 'r' (đọc).
+191,File,DienKhuyet,Điền mode ghi đè file?,"open('data.txt', '___')",,,,,w,w' là ghi đè.
+192,File,TracNghiem,Mode 'w' sẽ làm gì nếu file đã tồn tại?,,Ghi nối tiếp,Xóa sạch dữ liệu cũ,Báo lỗi,Tạo file copy,B,Mode 'w' sẽ truncate (xóa) nội dung cũ.
+193,File,TracNghiem,Mode nào dùng để ghi nối tiếp vào cuối file?,,w,r,a,x,C,a' là append (nối tiếp).
+194,File,TracNghiem,Con trỏ file nằm ở đâu khi mở mode 'a'?,,Đầu file,Cuối file,Giữa file,Ngẫu nhiên,B,Append (nối) nên con trỏ bắt đầu ở cuối file.
+195,File,TracNghiem,Mode nào trả về lỗi nếu file không tồn tại?,,w,a,r,w+,C,"Mode 'r' yêu cầu file phải tồn tại, nếu không sẽ lỗi FileNotFoundError."
+196,File,TracNghiem,"Mode nào dùng để tạo file mới, nếu file đã tồn tại thì báo lỗi?",,w,x,a,n,B,Mode 'x' (exclusive creation) dùng để tạo file mới an toàn.
+197,File,DienKhuyet,"Điền mode để mở file nhị phân (ảnh, video)?","open('img.png', '___')",rb,r,bin,b,A,"Thêm 'b' vào mode để xử lý binary (ví dụ 'rb', 'wb')."
+198,File,TracNghiem,Mode 'r+' có ý nghĩa gì?,,Chỉ đọc,Chỉ ghi,Đọc và Ghi,Tạo file mới,C,"r+' cho phép cả đọc và ghi, con trỏ ở đầu file."
+199,File,TracNghiem,Hàm nào đọc toàn bộ nội dung file thành một chuỗi?,,read(),readline(),readlines(),scan(),A,read() đọc hết file vào 1 string.
+200,File,TracNghiem,Hàm nào đọc file thành một LIST các dòng?,,read(),readlist(),readlines(),lines(),C,readlines() trả về danh sách các dòng.
+201,File,TracNghiem,Lệnh f.read(5) sẽ đọc bao nhiêu ký tự?,,5 dòng,5 từ,5 ký tự,Hết file,C,Tham số truyền vào read(n) là số byte/ký tự cần đọc.
+202,File,TracNghiem,Làm sao để đọc dòng đầu tiên của file?,,f.read(),f.readline(),f.lines[0],f.first(),B,readline() đọc từng dòng một.
+203,File,TracNghiem,Phương thức nào dùng để ghi chuỗi vào file?,,print(),input(),write(),save(),C,f.write(str) dùng để ghi nội dung.
+204,File,DienKhuyet,Lệnh nào ép dữ liệu từ bộ nhớ đệm xuống file ngay lập tức?,f.___(),,,,,flush,flush() đẩy dữ liệu từ buffer xuống ổ đĩa mà không cần đóng file.
+205,File,SuaLoi,f.write(100) sẽ bị lỗi gì?,,SyntaxError,TypeError,ValueError,IOError,B,"write() chỉ nhận string, phải dùng write(str(100))."
+206,File,SuaLoi,"Muốn ghi list ['A', 'B'] vào file, code nào đúng?",,"f.write(['A','B'])","f.write('A', 'B')","f.writelines(['A', 'B'])","f.dump(['A','B'])",C,writelines() nhận vào một list các chuỗi.
+207,File,TracNghiem,"Để đọc file tiếng Việt không bị lỗi font, cần tham số gì?","open(..., ___='utf-8')",format,style,encoding,type,C,Tham số encoding='utf-8' giúp đọc ký tự Unicode.
+208,File,TracNghiem,File path 'C:\Users\Name' trong Python cần chú ý gì?,,Dùng dấu /,Nhân đôi dấu \ (escape),Thêm r'' trước chuỗi,"Cả A, B, C đều được",D,Đường dẫn Windows cần xử lý ký tự escape \.
+209,File,SuaLoi,Code open('data.txt') mặc định tìm file ở đâu?,,Desktop,Thư mục cài Python,Cùng thư mục chứa file code,Ổ C:,C,Mặc định là relative path (đường dẫn tương đối) tại thư mục chạy script.
+210,File,SuaLoi,Quên đóng file có tác hại gì?,,Tốn bộ nhớ,Mất dữ liệu chưa lưu,Lỗi khi file khác mở,"Cả A, B, C",D,Không đóng file gây leak resource và mất dữ liệu đệm.
+211,File,TracNghiem,Tại sao nên dùng 'with open(...) as f'?,,Code ngắn hơn,Tự động đóng file,Chạy nhanh hơn,Đọc file kỹ hơn,B,Cấu trúc with đảm bảo file luôn được đóng (close) kể cả khi có lỗi.
+212,File,DienKhuyet,Điền từ khóa để mở file an toàn?,___ open('file.txt') as f:,,,,,with,Cú pháp 'with open...'.
+213,File,SuaLoi,Lỗi sai khi dùng mode 'r' để ghi file?,"f = open('t.txt', 'r')
+f.write('Hi')",Sai tên file,Sai mode,Sai lệnh write,Không lỗi,B,"Mode 'r' chỉ cho phép đọc, gọi write() sẽ lỗi."
+214,File,DienKhuyet,Hàm kiểm tra file có đóng chưa?,f.___prop,,,,,closed,Thuộc tính f.closed trả về True nếu file đã đóng.
+215,File,TracNghiem,"Để xóa một file, cần import thư viện nào?",,sys,math,os,file,C,Dùng os.remove() để xóa file.
+216,NgoaiLe,TracNghiem,Khối lệnh nào dùng để bắt lỗi?,,try...catch,try...except,do...while,if...else,B,Python dùng try...except.
+217,NgoaiLe,TracNghiem,Lỗi chia cho 0 gọi là gì?,print(10 / 0),ValueError,ZeroDivisionError,MathError,TypeError,B,Lỗi chia cho số 0.
+218,NgoaiLe,TracNghiem,Lỗi khi truy cập index không tồn tại trong list?,L = [1]; print(L[5]),KeyError,IndexError,RangeError,ValueError,B,IndexError xảy ra khi chỉ số vượt quá giới hạn.
+219,NgoaiLe,TracNghiem,Lỗi khi tra cứu key không có trong Dictionary?,D = {'a': 1}; print(D['b']),IndexError,KeyError,NameError,FindError,B,KeyError là lỗi thiếu khóa trong dict.
+220,NgoaiLe,SuaLoi,Code int('hello') sinh lỗi gì?,,TypeError,ValueError,NameError,SyntaxError,B,Không thể chuyển chuỗi chữ sang số nguyên -> ValueError.
+221,NgoaiLe,TracNghiem,Có thể dùng nhiều except cho 1 try không?,,Không,"Có, tối đa 2","Có, bao nhiêu cũng được",Chỉ 1 cái,C,"Có thể bắt riêng từng lỗi: except ValueError, except IOError..."
+222,NgoaiLe,DienKhuyet,Điền từ khóa để bắt mọi loại lỗi?,except ___:,,,,,Exception,Exception là lớp cha của hầu hết các lỗi.
+223,NgoaiLe,DienKhuyet,Bắt lỗi nhập liệu?,"try:
+ x=int(input())
+except ___:",,,,,ValueError,Nhập chữ vào int() gây ValueError.
+224,NgoaiLe,TracNghiem,Lệnh pass trong except dùng để làm gì?,,Dừng chương trình,Bỏ qua lỗi (không làm gì),In lỗi ra,Thử lại,B,"pass là lệnh rỗng, dùng để lờ đi lỗi."
+225,NgoaiLe,TracNghiem,Khối 'else' trong try...except chạy khi nào?,,Luôn chạy,Khi CÓ lỗi,Khi KHÔNG có lỗi,Khi file đóng,C,Else chỉ chạy khi khối Try hoàn thành trọn vẹn không lỗi.
+226,NgoaiLe,TracNghiem,Khối 'finally' chạy khi nào?,,Khi có lỗi,Khi không có lỗi,Luôn luôn chạy,Khi chương trình dừng,C,Finally luôn chạy dù có lỗi hay không (thường dùng để cleanup).
+227,NgoaiLe,TracNghiem,Biến 'e' trong 'except Exception as e' chứa gì?,,Tên lỗi,Thông tin chi tiết lỗi,Thời gian lỗi,Dòng lỗi,B,"Biến e chứa object lỗi, in ra sẽ thấy thông báo chi tiết."
+228,NgoaiLe,TracNghiem,Bạn muốn App không bị văng (crash) khi user nhập sai. Bạn dùng gì?,,if...else,while loop,try...except,pass,C,Cơ chế try...except giúp chương trình tiếp tục chạy khi gặp lỗi.
+229,NgoaiLe,TracNghiem,Lệnh nào dùng để tự tạo (ném ra) một lỗi?,,error(),throw,raise,jump,C,Từ khóa raise dùng để ném ngoại lệ thủ công.
+230,Matplotlib,TracNghiem,Thư viện Matplotlib thường được import dưới tên tắt là gì?,,mpl,plt,mat,plot,B,import matplotlib.pyplot as plt.
+231,Matplotlib,TracNghiem,Hàm plt.plot() dùng để vẽ biểu đồ gì?,,Cột,Tròn,Đường (Line),Miền,C,Plot mặc định vẽ đường nối các điểm.
+232,Matplotlib,TracNghiem,Hàm plt.bar() dùng để vẽ biểu đồ gì?,,Cột (Bar),Thanh ngang,Tròn,Phân tán,A,Bar chart.
+233,Matplotlib,TracNghiem,Hàm plt.scatter() dùng để vẽ biểu đồ gì?,,Đường,Chấm (Phân tán),Cột chồng,Bánh,B,Scatter plot vẽ các điểm rời rạc.
+234,Matplotlib,TracNghiem,Hàm plt.pie() dùng để vẽ biểu đồ gì?,,Bánh (Tròn),Đường,Cột,Lưới,A,Pie chart.
+235,Matplotlib,TracNghiem,Hàm plt.hist() dùng để vẽ biểu đồ gì?,,Lịch sử,Tần suất (Histogram),Đường cong,Hộp,B,Histogram thể hiện phân bố dữ liệu.
+236,Matplotlib,DienKhuyet,Điền lệnh hiển thị biểu đồ?,plt.___(),,,,,show,plt.show() render biểu đồ.
+237,Matplotlib,SuaLoi,"plt.plot([1,2,3]) thiếu trục nào?",,Trục X,Trục Y,"Không thiếu, tự sinh trục X",Thiếu cả hai,C,"Nếu chỉ truyền 1 list, nó coi đó là Y và tự sinh X = [0, 1, 2...]."
+238,Matplotlib,TracNghiem,"Để vẽ biểu đồ cột nằm ngang, dùng hàm gì?",,plt.bar(),plt.barh(),plt.hbar(),plt.column(),B,barh = horizontal bar.
+239,Matplotlib,DienKhuyet,Lệnh xóa biểu đồ để vẽ lại?,plt.___(),,,,,clf,clf() = clear figure.
+240,Matplotlib,TracNghiem,Hàm đặt tiêu đề cho biểu đồ?,,plt.name(),plt.header(),plt.title(),plt.top(),C,Title.
+241,Matplotlib,TracNghiem,Hàm đặt nhãn cho trục hoành (ngang)?,,plt.xlabel(),plt.ylabel(),plt.labelx(),plt.xname(),A,xlabel.
+242,Matplotlib,TracNghiem,Hàm đặt nhãn cho trục tung (dọc)?,,plt.xlabel(),plt.ylabel(),plt.labely(),plt.yname(),B,ylabel.
+243,Matplotlib,TracNghiem,Hàm hiển thị chú thích (Legend)?,,plt.note(),plt.legend(),plt.show(),plt.key(),B,Legend hiện các nhãn (label) của đường vẽ.
+244,Matplotlib,DienKhuyet,Tham số nào trong plt.plot dùng để đặt tên cho chú thích?,"plt.plot(..., ___='Data')",,,,,label,label='Tên' được dùng bởi legend().
+245,Matplotlib,TracNghiem,"Để bật lưới kẻ ô background, dùng lệnh gì?",,plt.grid(True),plt.net(),plt.background(),plt.line(),A,plt.grid()
+246,Matplotlib,TracNghiem,Màu đỏ trong Matplotlib viết tắt là gì?,,r',red',d',b',A,"r' = red, 'b' = blue, 'g' = green."
+247,Matplotlib,DienKhuyet,Để vẽ 2 đường trên cùng 1 biểu đồ?,Gọi hàm plt.___() 2 lần,,,,,plot,Chỉ cần gọi plt.plot() 2 lần trước khi show().
+248,Matplotlib,TracNghiem,Hàm plt.xticks() dùng để làm gì?,,Vẽ dấu X,Chỉnh các vạch chia trên trục X,Xóa trục X,Thêm trục X phụ,B,Điều chỉnh vị trí và nhãn của các vạch (ticks) trên trục X.
+249,Matplotlib,SuaLoi,"Muốn vẽ nét đứt (dashed line), dùng tham số nào?",,style='--',linestyle='--',line='dashed',type='--',B,linestyle (hoặc ls).
+250,Matplotlib,DienKhuyet,Đổi màu đường vẽ thành màu xanh lá?,"plt.plot(..., color='___')",,,,,g,g' là green.
+251,Matplotlib,TracNghiem,Tham số 'marker' trong plt.plot dùng để làm gì?,,Đánh dấu các điểm dữ liệu,Tô màu nền,Làm đậm đường,Viết chữ,A,"Marker (ví dụ 'o', 'x') đánh dấu tại các điểm (x,y)."
+252,Matplotlib,TracNghiem,"Code: plt.plot(x, y, 'ro') sẽ vẽ gì?",,Đường màu đỏ,Chấm tròn màu đỏ (không nối đường),Đường tròn đỏ,Lỗi,B,ro' = red color + circle marker (no line style).
+253,Matplotlib,TracNghiem,Tham số 'explode' trong biểu đồ tròn dùng để làm gì?,,Nổ tung biểu đồ,Tách rời 1 miếng bánh ra,Làm to biểu đồ,Đổi màu,B,Explode tách 1 phần ra để nhấn mạnh.
+254,Matplotlib,TracNghiem,Tham số 'autopct' trong plt.pie dùng để làm gì?,,Tự động tô màu,Hiển thị % giá trị,Tự xoay,Tự lưu,B,auto percentage: định dạng hiển thị số % (ví dụ '%1.1f%%').
+255,Matplotlib,SuaLoi,Biểu đồ tròn cần tham số gì để hiện tên các miếng?,"plt.pie(sizes, ___=labels)",names,labels,tags,titles,B,labels=...
+256,Matplotlib,TracNghiem,Hàm plt.axis('equal') có tác dụng gì với biểu đồ tròn?,,Làm nó méo,Làm nó tròn đều,Xóa trục,Căn giữa,B,"Đảm bảo tỉ lệ trục x, y bằng nhau để hình tròn không bị méo thành elip."
+257,Matplotlib,TracNghiem,Tham số 'startangle=90' trong pie chart làm gì?,,Xoay điểm bắt đầu 90 độ,Vẽ 90% biểu đồ,Nghiêng 90 độ,Phóng to 90 lần,A,Xoay miếng đầu tiên bắt đầu từ góc 12h (90 độ) thay vì 3h (0 độ).
+258,Matplotlib,TracNghiem,Shadow=True trong pie chart tạo hiệu ứng gì?,,Làm mờ,Đổ bóng,Tăng sáng,Đổi màu đen,B,Đổ bóng 3D giả.
+259,Matplotlib,DienKhuyet,Tham số chỉnh độ mờ (trong suốt) của hình vẽ?,alpha=___,,,,,0.5,"alpha=0: Hoàn toàn trong suốt (vô hình, không nhìn thấy gì cả).
+
+alpha=0.5: Mờ 50% (bán trong suốt, nhìn xuyên qua được một nửa).
+
+alpha=1: Hoàn toàn đậm đặc (màu sắc rõ nét, che lấp các vật phía sau - đây là mặc định)."
+260,Matplotlib,DienKhuyet,Hàm tạo một figure mới kích thước 10x5 inch?,"plt.figure(figsize=(___, ___))",,,,,"10, 5","figsize=(width, height)."
+261,Matplotlib,TracNghiem,"Muốn so sánh tương quan giữa Chiều cao và Cân nặng, dùng biểu đồ nào?",,Line,Bar,Scatter,Pie,C,Scatter plot tốt nhất để xem tương quan (correlation).
+262,Matplotlib,TracNghiem,Sếp muốn xem Biến động giá cổ phiếu trong 30 ngày. Dùng biểu đồ gì?,,Pie,Line,Scatter,Bar,B,Line chart thể hiện xu hướng theo thời gian tốt nhất.
+263,Matplotlib,SuaLoi,"Code plt.bar(['A'], [10, 20]) lỗi gì?",,Thiếu màu,"Sai số lượng phần tử X, Y",Bar không vẽ được 1 cột,Không lỗi,B,"X có 1 phần tử ('A') mà Y có 2 (10, 20) -> Mismatch dimension."
+264,Matplotlib,TracNghiem,"Để vẽ nhiều biểu đồ con trong 1 hình, dùng hàm gì?",,plt.multi(),plt.subplot(),plt.mini(),plt.child(),B,"subplot(rows, cols, index)."
+265,Matplotlib,TracNghiem,Hàm plt.savefig('test.png') làm gì?,,Lưu biểu đồ thành ảnh,Mở file ảnh,Xóa ảnh,In ra giấy,A,Lưu figure ra file.
+266,Matplotlib,TracNghiem,"Muốn lưu biểu đồ chất lượng cao cho in ấn, đuôi file nào tốt nhất?",,.png,.jpg,.pdf,.gif,C,"PDF hoặc SVG là vector, in không bị vỡ hạt."
+267,Matplotlib,SuaLoi,plt.show() đặt ở đâu là đúng nhất?,,Đầu chương trình,Giữa chương trình,Cuối cùng sau khi vẽ xong,Trước khi import,C,Phải vẽ xong hết mới show.
+268,Matplotlib,TracNghiem,Thư viện NumPy thường đi kèm Matplotlib để làm gì?,,Tạo dữ liệu số (mảng) để vẽ,Chỉnh màu,Lưu file,Tạo giao diện,A,NumPy tạo array dữ liệu đầu vào cho Matplotlib cực nhanh.
+269,Matplotlib,TracNghiem,Colormap (cmap) thường dùng trong biểu đồ nào?,,Line,Scatter / Heatmap,Pie,Bar,B,Scatter hoặc biểu đồ nhiệt dùng cmap để thể hiện độ lớn bằng màu sắc.
